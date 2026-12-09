@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maison Biya | Elegance, Reimagined</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #faf7f3;
+      color: #292323;
+    }
+
+    header {
+      padding: 22px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 18px;
+      background: #faf7f3;
+    }
+
+    .logo {
+      font-family: Georgia, serif;
+      font-size: 27px;
+      letter-spacing: 3px;
+      color: #392d30;
+    }
+
+    nav {
+      display: flex;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #392d30;
+      font-size: 12px;
+      letter-spacing: 1px;
+    }
+
+    .hero {
+      min-height: 570px;
+      display: flex;
+      align-items: center;
+      padding: 70px 9%;
+      background:
+        linear-gradient(
+          90deg,
+          rgba(35, 25, 25, 0.48),
+          rgba(35, 25, 25, 0.05)
+        ),
+        url("https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1800&q=85")
+        center/cover;
+      color: white;
+    }
+
+    .hero-content {
+      max-width: 500px;
+    }
+
+    .hero small {
+      letter-spacing: 4px;
+      font-size: 11px;
+    }
+
+    .hero h1 {
+      font-family: Georgia, serif;
+      font-size: clamp(42px, 7vw, 72px);
+      font-weight: normal;
+      margin: 20px 0;
+      line-height: 1.1;
+    }
+
+    .hero p {
+      line-height: 1.8;
+      font-size: 14px;
+      margin-bottom: 28px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 15px 30px;
+      background: #e9c9ce;
+      color: #302528;
+      text-decoration: none;
+      font-size: 12px;
+      letter-spacing: 2px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #fff;
+    }
+
+    .section {
+      padding: 75px 8%;
+      text-align: center;
+    }
+
+    .section-label {
+      color: #a77c83;
+      font-size: 11px;
+      letter-spacing: 3px;
+    }
+
+    .section h2 {
+      font-family: Georgia, serif;
+      font-size: 38px;
+      font-weight: normal;
+      margin: 15px 0 35px;
+    }
+
+    .categories {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .category img {
+      width: 100%;
+      height: 330px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .category h3 {
+      font-family: Georgia, serif;
+      font-weight: normal;
+      font-size: 23px;
+      margin: 17px 0 10px;
+    }
+
+    .category a {
+      color: #8e626c;
+      font-size: 12px;
+      text-decoration: none;
+      letter-spacing: 1px;
+    }
+
+    .about {
+      background: #f0e2df;
+      padding: 75px 12%;
+      text-align: center;
+    }
+
+    .about h2 {
+      font-family: Georgia, serif;
+      font-size: 38px;
+      font-weight: normal;
+      margin-bottom: 20px;
+    }
+
+    .about p {
+      max-width: 650px;
+      margin: auto;
+      line-height: 1.9;
+      color: #625354;
+      font-size: 14px;
+    }
+
+    footer {
+      background: #292323;
+      color: #f9eeee;
+      text-align: center;
+      padding: 35px 15px;
+    }
+
+    footer h2 {
+      font-family: Georgia, serif;
+      font-weight: normal;
+      letter-spacing: 3px;
+      margin-bottom: 12px;
+    }
+
+    footer p {
+      font-size: 12px;
+      color: #d7c5c5;
+      line-height: 2;
+    }
+
+    @media (max-width: 700px) {
+      header {
+        justify-content: center;
+      }
+
+      nav {
+        justify-content: center;
+        gap: 14px;
+      }
+
+      .hero {
+        min-height: 480px;
+        padding: 55px 7%;
+      }
+
+      .categories {
+        grid-template-columns: 1fr;
+      }
+
+      .category img {
+        height: 360px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">MAISON BIYA</div>
+
+    <nav>
+      <a href="index.html">HOME</a>
+      <a href="shop.html">SHOP</a>
+      <a href="collections.html">COLLECTIONS</a>
+      <a href="about.html">ABOUT</a>
+      <a href="cart.html">BAG</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <small>WELCOME TO MAISON BIYA</small>
+
+      <h1>Elegance,<br>Reimagined.</h1>
+
+      <p>
+        Discover thoughtfully selected fashion and
+        accessories that celebrate your personal style.
+        A little elegance for every day.
+      </p>
+
+      <a href="shop.html" class="btn">EXPLORE THE SHOP</a>
+    </div>
+  </section>
+
+  <section class="section">
+    <span class="section-label">CURATED FOR YOU</span>
+
+    <h2>Discover Our World</h2>
+
+    <div class="categories">
+
+      <div class="category">
+        <img
+          src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=85"
+          alt="Women's fashion"
+        >
+        <h3>Fashion Finds</h3>
+        <a href="shop.html">EXPLORE MORE →</a>
+      </div>
+
+      <div class="category">
+        <img
+          src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=800&q=85"
+          alt="Fashion accessories"
+        >
+        <h3>Accessories</h3>
+        <a href="shop.html">EXPLORE MORE →</a>
+      </div>
+
+      <div class="category">
+        <img
+          src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=85"
+          alt="Elegant everyday outfits"
+        >
+        <h3>Everyday Elegance</h3>
+        <a href="shop.html">EXPLORE MORE →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="about">
+    <span class="section-label">THE MAISON BIYA EDIT</span>
+
+    <h2>A Touch of Elegance</h2>
+
+    <p>
+      Maison Biya is a curated fashion destination
+      inspired by timeless elegance and modern femininity.
+      We believe style is personal, effortless and uniquely yours.
+      Discover pieces that make every day feel special.
+    </p>
+  </section>
+
+  <footer>
+    <h2>MAISON BIYA</h2>
+    <p>Elegance, Reimagined.</p>
+    <p>Follow us on Instagram, Facebook & TikTok</p>
+    <p>© 2026 Maison Biya. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
