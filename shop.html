@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop | Maison Biya</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --ivory: #faf7f2;
+  --blush: #f0dfe0;
+  --rose: #b78391;
+  --dark: #302727;
+  --muted: #887b78;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--ivory);
+  color: var(--dark);
+  font-family: 'DM Sans', sans-serif;
+}
+
+.announcement {
+  background: var(--dark);
+  color: white;
+  text-align: center;
+  padding: 11px;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+header {
+  padding: 23px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #eadfdb;
+}
+
+.logo {
+  font: 26px 'Playfair Display', serif;
+  letter-spacing: 3px;
+}
+
+nav {
+  display: flex;
+  gap: 22px;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--dark);
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+nav a:hover {
+  color: var(--rose);
+}
+
+.hero {
+  text-align: center;
+  padding: 85px 20px;
+  background: var(--blush);
+}
+
+.hero .small {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: var(--rose);
+}
+
+.hero h1 {
+  font: 52px 'Playfair Display', serif;
+  margin: 17px 0;
+}
+
+.hero p {
+  color: #746461;
+  font-size: 12px;
+  line-height: 2;
+}
+
+.products-section {
+  padding: 65px 7%;
+}
+
+.heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.heading h2 {
+  font: 36px 'Playfair Display', serif;
+}
+
+.heading p {
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-top: 10px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px 20px;
+}
+
+.product img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  background: var(--blush);
+}
+
+.product h3 {
+  font: 19px 'Playfair Display', serif;
+  margin-top: 13px;
+}
+
+.price {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 8px 0;
+}
+
+.product button {
+  background: transparent;
+  border: 1px solid var(--rose);
+  padding: 11px 16px;
+  color: var(--dark);
+  cursor: pointer;
+  font-size: 10px;
+  letter-spacing: 1px;
+  margin-top: 5px;
+}
+
+.product button:hover {
+  background: var(--rose);
+  color: white;
+}
+
+.cart-link {
+  background: var(--dark);
+  color: white;
+  padding: 13px 20px;
+  text-align: center;
+  display: block;
+  margin: 35px auto 0;
+  width: fit-content;
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-decoration: none;
+}
+
+footer {
+  background: var(--dark);
+  color: white;
+  text-align: center;
+  padding: 45px 15px;
+}
+
+footer h2 {
+  font: 27px 'Playfair Display', serif;
+  letter-spacing: 3px;
+}
+
+footer p {
+  font-size: 11px;
+  color: #d6c6c4;
+  margin-top: 12px;
+}
+
+@media(max-width:700px) {
+  header {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  nav {
+    gap: 13px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  nav a {
+    font-size: 9px;
+  }
+
+  .products {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px 12px;
+  }
+
+  .hero h1 {
+    font-size: 40px;
+  }
+
+  .products-section {
+    padding: 50px 5%;
+  }
+}
+
+@media(max-width:380px) {
+  .products {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="announcement">
+  A LITTLE LUXURY, JUST FOR YOU ♡
+</div>
+
+<header>
+  <a class="logo" href="index.html">MAISON BIYA</a>
+
+  <nav>
+    <a href="index.html">HOME</a>
+    <a href="shop.html">SHOP</a>
+    <a href="collections.html">COLLECTIONS</a>
+    <a href="about.html">OUR STORY</a>
+    <a href="cart.html">BAG</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <p class="small">CURATED WITH LOVE</p>
+  <h1>Discover Your Style</h1>
+  <p>Timeless pieces, feminine details and little things you'll adore.</p>
+</section>
+
+<section class="products-section">
+
+  <div class="heading">
+    <h2>Our Collection</h2>
+    <p>FIND SOMETHING BEAUTIFUL</p>
+  </div>
+
+  <div class="products" id="products"></div>
+
+  <a href="cart.html" class="cart-link">
+    VIEW YOUR SHOPPING BAG
+  </a>
+
+</section>
+
+<footer>
+  <h2>MAISON BIYA</h2>
+  <p>Elegance, Reimagined.</p>
+  <p>Follow us @maisonbiyafinds</p>
+  <p>© 2026 Maison Biya</p>
+</footer>
+
+<script>
+const products = [
+  {
+    id: 1,
+    name: "The Blush Edit",
+    price: 2500,
+    image: "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=600"
+  },
+  {
+    id: 2,
+    name: "Classic Handbag",
+    price: 3200,
+    image: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600"
+  },
+  {
+    id: 3,
+    name: "Pearl Elegance",
+    price: 1200,
+    image: "https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=600"
+  },
+  {
+    id: 4,
+    name: "Everyday Chic",
+    price: 2800,
+    image: "https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600"
+  },
+  {
+    id: 5,
+    name: "The Timeless Pair",
+    price: 3500,
+    image: "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=600"
+  },
+  {
+    id: 6,
+    name: "Soft Luxury",
+    price: 1800,
+    image: "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=600"
+  }
+];
+
+const container = document.getElementById("products");
+
+products.forEach(product => {
+  const card = document.createElement("div");
+  card.className = "product";
+
+  const img = document.createElement("img");
+  img.src = product.image;
+  img.alt = product.name;
+
+  const name = document.createElement("h3");
+  name.textContent = product.name;
+
+  const price = document.createElement("p");
+  price.className = "price";
+  price.textContent = "Rs. " + product.price.toLocaleString("en-PK");
+
+  const button = document.createElement("button");
+  button.textContent = "ADD TO BAG";
+  button.onclick = () => addToBag(product);
+
+  card.append(img, name, price, button);
+  container.appendChild(card);
+});
+
+function addToBag(product) {
+  let bag = JSON.parse(localStorage.getItem("maisonBiyaBag") || "[]");
+
+  const existing = bag.find(item => item.id === product.id);
+
+  if (existing) {
+    existing.quantity += 1;
+  } else {
+    bag.push({...product, quantity: 1});
+  }
+
+  localStorage.setItem("maisonBiyaBag", JSON.stringify(bag));
+
+  alert(product.name + " added to your shopping bag ♡");
+}
+</script>
+
+</body>
+</html>
