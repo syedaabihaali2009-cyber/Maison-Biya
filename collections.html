@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Collections | Maison Biya</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #faf7f3;
+      color: #302629;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      padding: 24px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    .logo {
+      font-family: Georgia, serif;
+      font-size: 25px;
+      letter-spacing: 3px;
+    }
+
+    nav {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: #302629;
+      text-decoration: none;
+      font-size: 12px;
+      letter-spacing: 1px;
+    }
+
+    .intro {
+      text-align: center;
+      padding: 75px 20px 45px;
+      background: #f0e2df;
+    }
+
+    .intro small {
+      color: #9a7078;
+      letter-spacing: 3px;
+    }
+
+    .intro h1 {
+      font-family: Georgia, serif;
+      font-size: 48px;
+      font-weight: normal;
+      margin: 18px 0;
+    }
+
+    .intro p {
+      color: #69585b;
+      line-height: 1.8;
+      font-size: 14px;
+    }
+
+    .collections {
+      padding: 65px 8%;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .collection img {
+      width: 100%;
+      height: 360px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .collection h2 {
+      font-family: Georgia, serif;
+      font-weight: normal;
+      font-size: 25px;
+      margin: 18px 0 8px;
+    }
+
+    .collection p {
+      color: #76676a;
+      font-size: 13px;
+      line-height: 1.7;
+      margin-bottom: 15px;
+    }
+
+    .collection a {
+      color: #936b75;
+      text-decoration: none;
+      font-size: 12px;
+      letter-spacing: 1px;
+    }
+
+    footer {
+      background: #292323;
+      color: #f9eeee;
+      text-align: center;
+      padding: 35px 15px;
+    }
+
+    footer h2 {
+      font-family: Georgia, serif;
+      font-weight: normal;
+      letter-spacing: 3px;
+      margin-bottom: 12px;
+    }
+
+    footer p {
+      font-size: 12px;
+      color: #d7c5c5;
+      line-height: 2;
+    }
+
+    @media (max-width: 700px) {
+      header {
+        justify-content: center;
+      }
+
+      nav {
+        justify-content: center;
+        gap: 13px;
+      }
+
+      .collections {
+        grid-template-columns: 1fr;
+      }
+
+      .collection img {
+        height: 390px;
+      }
+
+      .intro h1 {
+        font-size: 38px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">MAISON BIYA</div>
+
+    <nav>
+      <a href="index.html">HOME</a>
+      <a href="shop.html">SHOP</a>
+      <a href="collections.html">COLLECTIONS</a>
+      <a href="about.html">ABOUT</a>
+      <a href="cart.html">BAG</a>
+    </nav>
+  </header>
+
+  <section class="intro">
+    <small>THE MAISON BIYA EDIT</small>
+    <h1>Our Collections</h1>
+    <p>
+      Explore thoughtfully curated pieces
+      for every mood and every moment.
+    </p>
+  </section>
+
+  <section class="collections">
+
+    <div class="collection">
+      <img
+        src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=85"
+        alt="Women's clothing"
+      >
+      <h2>Clothing</h2>
+      <p>Discover elegant outfits and modern fashion finds.</p>
+      <a href="shop.html">SHOP NOW →</a>
+    </div>
+
+    <div class="collection">
+      <img
+        src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=800&q=85"
+        alt="Fashion accessories"
+      >
+      <h2>Accessories</h2>
+      <p>Little details that make every look special.</p>
+      <a href="shop.html">SHOP NOW →</a>
+    </div>
+
+    <div class="collection">
+      <img
+        src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=85"
+        alt="Everyday fashion"
+      >
+      <h2>Everyday Finds</h2>
+      <p>Effortless pieces for your everyday wardrobe.</p>
+      <a href="shop.html">SHOP NOW →</a>
+    </div>
+
+  </section>
+
+  <footer>
+    <h2>MAISON BIYA</h2>
+    <p>Elegance, Reimagined.</p>
+    <p>© 2026 Maison Biya. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
